@@ -1,0 +1,139 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.header {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+
+
+.header-logo {
+    border: black solid 1px;
+    border-radius: 10px;
+    height: 100px;
+}
+
+.links {
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+    margin-right: 20px;
+    display: inline-block;
+    transition: transform 500ms;
+}
+
+.links:hover {
+    color: red;
+    transform: scale(1.2);
+}
+
+.home {
+    min-height: fit-content;
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+
+.home-content {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-content: center; */
+    padding: 10px;
+}
+
+.home-content>h1 {
+    font-size: 60px;
+}
+
+#name {
+    color: purple;
+}
+
+.home-content>p {
+    text-align: justify;
+    margin: 20px 0px 20px 0px;
+}
+
+.home-content>a {
+    margin: 10px;
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    width: fit-content;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+.home-image {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#img1 {
+    width: 100%;
+
+    max-width: 400px;
+}
+
+#img2 {
+    position: absolute;
+    width: 70%;
+    max-width: 500px;
+
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+
+}
+
+.about {
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+
+.about-img {
+    width: 100%;
+}
+
+.about-image>img {
+    padding: 10px;
+    border-radius: 20px;
+    width: 100%;
+    height: auto;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    align-content: center;
+    justify-content: center;
+}
+
+.about-content>h1 {
+    color: blue;
+}
+
+.about-content>p {
+    text-align: justify;
+
+}
